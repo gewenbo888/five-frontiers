@@ -378,6 +378,7 @@ function FrontierSection({ f, last }: { f: Frontier; last: boolean }) {
 
 function Footer() {
   return (
+    <>
         <section className="max-w-wide mx-auto px-6 md:px-10 py-12 border-t border-line text-left">
           <div className="font-mono text-[10px] uppercase tracking-[0.2em] opacity-70 mb-2">
             <span>SOVEREIGN MONETIZATION STACK · PSYVERSE</span><span className="cjk opacity-75 text-[0.88em]"> · 主权数字资产与工具矩阵 · PSYVERSE</span>
@@ -468,5 +469,6 @@ function Footer() {
         </div>
       </div>
     </footer>
+    </>
   );
 }
