@@ -378,6 +378,31 @@ function FrontierSection({ f, last }: { f: Frontier; last: boolean }) {
 
 function Footer() {
   return (
+        <section className="max-w-wide mx-auto px-6 md:px-10 py-12 border-t border-line text-left">
+          <div className="font-mono text-[10px] uppercase tracking-[0.2em] opacity-70 mb-2">
+            <span>SOVEREIGN MONETIZATION STACK · PSYVERSE</span><span className="cjk opacity-75 text-[0.88em]"> · 主权数字资产与工具矩阵 · PSYVERSE</span>
+          </div>
+          <h2 className="text-xl md:text-2xl font-bold mb-2">
+            <span>Stop Losing $400+/mo on 12% Platform Fees</span><span className="cjk opacity-75 text-[0.88em]"> · 别再让 12% 平台抽成吞噬你的现金流</span>
+          </h2>
+          <p className="text-sm opacity-80 leading-relaxed mb-5">
+            <span>After 29 days testing 79 live tools across 180 runs, we open-sourced all 79 MCP/x402 APIs and bundled 77 self-hosted kits ($59 vs $1,663) plus the 180k-word Reality Sovereignty Digital OS ($29), so 100% margin stays yours.</span><span className="cjk opacity-75 text-[0.88em]"> · 经过 29 天 180 轮实测 79 款在线工具，所以我们将 79 个 MCP/x402 接口、77 套自托管源码包（$59 对比 $1,663）与 18 万字《现实主权》数字版（¥99 / $29）直接打包交付，利润 100% 归你。</span>
+          </p>
+          <div className="grid sm:grid-cols-2 gap-3 mb-4">
+            <a href="https://psyverse.fun/pay?src=five-frontiers" target="_blank" rel="noopener noreferrer" className="block rounded-xl border border-current/20 p-4 hover:border-current/50 transition-colors">
+              <div className="font-mono text-[10px] uppercase tracking-wider opacity-70"><span>FLAGSHIP TREATISE · $29 / ¥99</span><span className="cjk opacity-75 text-[0.88em]"> · 旗舰著作 · ¥99 / $29</span></div>
+              <div className="text-sm md:text-base font-semibold mt-1"><span>Reality Sovereignty Digital Edition →</span><span className="cjk opacity-75 text-[0.88em]"> · 《现实主权》五卷本数字自贩机 →</span></div>
+            </a>
+            <a href="https://sovereign-ai.psyverse.fun/?src=five-frontiers" target="_blank" rel="noopener noreferrer" className="block rounded-xl border border-current/20 p-4 hover:border-current/50 transition-colors">
+              <div className="font-mono text-[10px] uppercase tracking-wider opacity-70"><span>PRODUCTION BUNDLE · $59 VS $1,663</span><span className="cjk opacity-75 text-[0.88em]"> · 生产源码合辑 · $59 对比 $1,663</span></div>
+              <div className="text-sm md:text-base font-semibold mt-1"><span>Sovereign AI Hub (79 Tools · 77 Kits) →</span><span className="cjk opacity-75 text-[0.88em]"> · Sovereign AI Hub（79 工具 · 77 源码包）→</span></div>
+            </a>
+          </div>
+          <div className="flex flex-wrap gap-5 font-mono text-xs opacity-75">
+            <a href="https://ai-for-money.psyverse.fun/?src=five-frontiers" target="_blank" rel="noopener noreferrer" className="hover:opacity-100 underline underline-offset-4"><span>AI for Money Playbooks ↗</span><span className="cjk opacity-75 text-[0.88em]"> · AI 搞钱实战配方库 ↗</span></a>
+            <a href="https://psyverse.fun/payment?src=five-frontiers" target="_blank" rel="noopener noreferrer" className="hover:opacity-100 underline underline-offset-4"><span>Official Settlement (WeChat · Alipay · USDC · PayPal) ↗</span><span className="cjk opacity-75 text-[0.88em]"> · 官方收款通道（微信 · 支付宝 · USDC · PayPal）↗</span></a>
+          </div>
+        </section>
     <footer className="border-t border-line bg-bg2/40">
       <div className="max-w-wide mx-auto px-6 md:px-10 py-14 md:py-20 grid md:grid-cols-3 gap-10">
         <div>
